@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://japan-cheat-sheet.github.io/sitemap.xml
