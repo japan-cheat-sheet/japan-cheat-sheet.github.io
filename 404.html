@@ -205,6 +205,27 @@ input[type="search"]:focus-visible { outline-offset: 2px; border-radius: var(--r
 .note { padding: 16px 20px; border: 1px solid var(--hair); border-radius: var(--r-input); background: var(--paper-deep); }
 .summary { font-size: 20px; }
 
+/* The answer under a substance page's question, the "At a glance" box, and the way back to the category page. */
+.answer { font-size: 20px; font-weight: 700; }
+.glance { margin: 24px 0 32px; padding: var(--pad); border: 2px solid var(--ink); border-radius: var(--r-card); background: var(--paper); }
+.glance > h2 { margin-top: 0; font-size: 22px; }
+.facts { margin: 0 0 8px; }
+.facts > div { display: grid; gap: 2px 16px; padding: 10px 0; border-top: 1px solid var(--paper-deep); }
+.facts > div:first-child { border-top: 0; }
+.facts dt { font-size: 16px; color: var(--ink-soft); }
+.facts dd { margin: 0; font-weight: 700; overflow-wrap: anywhere; }
+@media (min-width: 720px) { .facts > div { grid-template-columns: 1fr 1fr; } }
+.hub-link { margin-top: 24px; font-weight: 700; }
+.checked { margin-top: 8px; margin-bottom: 8px; font-size: 15px; color: var(--ink-soft); }
+.amounts { width: 100%; margin: 0 0 24px; border-collapse: collapse; font-size: 17px; }
+.amounts th, .amounts td { padding: 8px 12px 8px 0; border-bottom: 1px solid var(--hair); text-align: left; vertical-align: top; }
+.amounts td:last-child, .amounts th:last-child { white-space: nowrap; }
+.by-category { margin-top: 24px; font-size: 20px; }
+.related { margin-top: 40px; }
+.related h2 { font-size: 22px; }
+.related ul { padding-left: 20px; }
+.related li { margin-bottom: 8px; }
+
 /* Numbered steps: one column, a rail between the numbers. */
 .steps { margin: 0 0 32px; padding: 0; list-style: none; counter-reset: step; }
 .steps > li { position: relative; min-height: 40px; padding: 6px 0 24px 56px; counter-increment: step; overflow-wrap: anywhere; }
